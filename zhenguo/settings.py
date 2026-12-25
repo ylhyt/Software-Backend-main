@@ -159,7 +159,7 @@ AUTH_PASSWORD_VALIDATORS = [
 
 LANGUAGE_CODE = 'en-us'
 
-TIME_ZONE = 'Asia/Changsha'
+TIME_ZONE = "Asia/Shanghai"
 
 USE_I18N = True
 
@@ -182,14 +182,14 @@ DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
 
 # Email settings —— 网易 126 邮箱
 EMAIL_BACKEND = 'django.core.mail.backends.smtp.EmailBackend'
-EMAIL_HOST = 'smtp.126.com'          # 126 专用服务器（smtp.163.com 也可用，两者共用后台）
+EMAIL_HOST = 'smtp.qq.com'          # 126 专用服务器（smtp.163.com 也可用，两者共用后台）
 EMAIL_PORT = 465                     # 465=SSL；若用 25 则必须配 TLS
 EMAIL_USE_SSL = True                 # 与 465 端口配对，二者必须一致
 EMAIL_USE_TLS = False                # SSL 模式下必须为 False
-EMAIL_HOST_USER = ''   # 登录账号（完整地址）
-EMAIL_HOST_PASSWORD = ''    # 不是登录密码！是 SMTP 授权码
-EMAIL_FROM = ''        # 必须与 EMAIL_HOST_USER 完全一致
-DEFAULT_FROM_EMAIL = EMAIL_FROM      # Django 内部默认发件人，建议一起设
+EMAIL_HOST_USER = '303636904@qq.com'   # 登录账号（完整地址）
+EMAIL_HOST_PASSWORD = 'otalsxnkwmelcadh'    # 不是登录密码！是 SMTP 授权码
+EMAIL_FROM = '303636904@qq.com'        # 必须与 EMAIL_HOST_USER 完全一致
+DEFAULT_FROM_EMAIL = '303636904@qq.com'      # Django 内部默认发件人，建议一起设
 
 # python -c "import smtplib; s=smtplib.SMTP_SSL('smtp.126.com',465);s.login('xpl226@126.com',''); print('OK')"
 
