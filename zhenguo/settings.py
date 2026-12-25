@@ -191,7 +191,7 @@ EMAIL_HOST_PASSWORD = ''    # 不是登录密码！是 SMTP 授权码
 EMAIL_FROM = ''        # 必须与 EMAIL_HOST_USER 完全一致
 DEFAULT_FROM_EMAIL = EMAIL_FROM      # Django 内部默认发件人，建议一起设
 
-# python -c "import smtplib; s=smtplib.SMTP_SSL('smtp.126.com',465);s.login('xpl226@126.com','RDjinC8rWA5NvdSM'); print('OK')"
+# python -c "import smtplib; s=smtplib.SMTP_SSL('smtp.126.com',465);s.login('xpl226@126.com',''); print('OK')"
 
 # Media settings
 MEDIA_SERVER = 'http://123.57.194.168:8000'
